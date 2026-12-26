@@ -1,5 +1,7 @@
 # Antigravity-Clash
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 [English](README.md) | 简体中文
 
 在不启用 macOS 系统代理或 TUN 模式的情况下，为 Antigravity 单独设置 Clash Verge 代理。
